@@ -86,7 +86,11 @@ lecture_sequence:
   materials:
   - name: CSE589_Network_Layer_IP.pdf
     url: https://xieyaxiongfly.github.io/CSE589_fall_2026/static_files/uploads/CSE589_IP.pdf
-- topic: 'Network Layer: Router'
+- topic: 'Network Layer: Router Part I'
+  materials:
+  - name: CSE589_Network_Layer_Router.pdf
+    url: https://xieyaxiongfly.github.io/CSE589_fall_2026/static_files/uploads/CSE589_Router.pdf
+- topic: 'Network Layer: Router Part II'
   materials:
   - name: CSE589_Network_Layer_Router.pdf
     url: https://xieyaxiongfly.github.io/CSE589_fall_2026/static_files/uploads/CSE589_Router.pdf
